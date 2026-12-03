@@ -1,23 +1,23 @@
 function checkPassword() {
 
-    // Our secret password
+     Our secret password
     let correctPassword = "6122024";
 
-    // Get the password Omar entered
+     Get the password Omar entered
     let enteredPassword =
         document.getElementById("password-input").value;
 
     if (enteredPassword === correctPassword) {
 
-        // Hide password screen
+         Hide password screen
         document.getElementById("password-screen").style.display = "none";
 
-        // Show welcome screen
+         Show welcome screen
         document.getElementById("welcome-screen").style.display = "block";
 
     } else {
 
-        // Show error message
+         Show error message
         document.getElementById("error-message").innerText =
             "Oops! Try again, my love ♡";
 
@@ -93,48 +93,48 @@ function openSection(sectionName) {
 
 
 
-/* Our Playlist - Music Player */
+* Our Playlist - Music Player *
 
-const playlistSongs = [
+const playlist = [
     {
         title: "مش حبيبي بس",
         artist: "أنغام",
-        file: "songs/song1.mp3"
+        file: "song1.mp3"
     },
     {
         title: "حظي ضحكلي",
         artist: "إليسا",
-        file: "songs/song2.mp3"
+        file: "song2.mp3"
     },
     {
         title: "قصر بعيد",
         artist: "تامر عاشور",
-        file: "songs/song3.mp3"
+        file: "song3.mp3"
     },
     {
         title: "إنتي السبب",
         artist: "BigSam",
-        file: "songs/song4.mp3"
+        file: "song4.mp3"
     },
     {
         title: "يا صبية",
         artist: "BigSam",
-        file: "songs/song5.mp3"
+        file: "song5.mp3"
     },
     {
         title: "تباعًا تباعًا",
         artist: "شيرين",
-        file: "songs/song6.mp3"
+        file: "song6.mp3"
     },
     {
         title: "إيدك في إيدي",
         artist: "عمر جابر",
-        file: "songs/song7.mp3"
+        file: "song7.mp3"
     },
     {
         title: "نفضل نرقص",
         artist: "أنغام",
-        file: "songs/song8.mp3"
+        file: "song8.mp3"
     }
 ];
 
@@ -147,9 +147,9 @@ const featuredCard = document.getElementById("featured-song");
 const featuredTitle = document.getElementById("featured-title");
 const featuredArtist = document.getElementById("featured-artist");
 const playlistContainer = document.querySelector(".playlist-container");
-    if (!audio || !nowPlaying || !playlistSongs[index]) return;
+    if (!audio || !nowPlaying || !playlist[index]) return;
 
-    const song = playlistSongs[index];
+    const song = playlist[index];
 if (featuredCard && featuredTitle && featuredArtist) {
     featuredCard.style.display = "flex";
     featuredTitle.textContent = song.title;
@@ -199,7 +199,7 @@ if (playlistContainer) {
 
     audio.play().catch(() => {
         nowPlaying.textContent =
-            "Add the audio file to the songs folder ♡";
+            "Add the audio file to the  folder ♡";
     });
 }
 
@@ -221,9 +221,9 @@ document.getElementById("playlist-audio")?.addEventListener("ended", () => {
 
 
 
-/* ==================================
+* ==================================
    OUR LOVE QUIZ - 10 QUESTIONS
-================================== */
+================================== *
 
 const quizQuestions = [
 
@@ -361,15 +361,15 @@ const quizQuestions = [
 
 
 
-/* ==================================
+* ==================================
    LOVE QUIZ - GAME LOGIC
-================================== */
+================================== *
 
 let currentQuestion = 0;
 let quizScore = 0;
 let answered = false;
 
-/* Start the game */
+* Start the game *
 
 function startQuiz() {
 
@@ -378,30 +378,30 @@ function startQuiz() {
     answered = false;
 
     document.querySelector(".quiz-container").innerHTML = `
-        <div class="quiz-top-heart">♡</div>
+        <div class="quiz-top-heart">♡<div>
 
-        <h4>A LITTLE GAME FOR MORI</h4>
+        <h4>A LITTLE GAME FOR MORI<h4>
 
-        <h1>How Well Do You Know Us? ♡</h1>
+        <h1>How Well Do You Know Us? ♡<h1>
 
         <p class="quiz-intro">
             Ten little questions. One beautiful story.
-        </p>
+        <p>
 
         <div class="quiz-progress">
-            <span id="question-number"></span>
-            <span id="quiz-hearts">♥ 0</span>
-        </div>
+            <span id="question-number"><span>
+            <span id="quiz-hearts">♥ 0<span>
+        <div>
 
         <div class="progress-bar">
-            <div id="progress-fill"></div>
-        </div>
+            <div id="progress-fill"><div>
+        <div>
 
-        <h2 id="quiz-question"></h2>
+        <h2 id="quiz-question"><h2>
 
-        <div id="quiz-options"></div>
+        <div id="quiz-options"><div>
 
-        <p id="quiz-feedback" aria-live="polite"></p>
+        <p id="quiz-feedback" aria-live="polite"><p>
 
         <button
             id="next-question"
@@ -409,13 +409,13 @@ function startQuiz() {
             style="display: none;"
         >
             Next Question ♡
-        </button>
+        <button>
     `;
 
     showQuestion();
 }
 
-/* Display each question */
+* Display each question *
 
 function showQuestion() {
 
@@ -430,7 +430,7 @@ function showQuestion() {
         `♥ ${quizScore}`;
 
     document.getElementById("progress-fill").style.width =
-        `${((currentQuestion + 1) / quizQuestions.length) * 100}%`;
+        `${((currentQuestion + 1)  quizQuestions.length) * 100}%`;
 
     document.getElementById("quiz-question").textContent =
         question.question;
@@ -458,7 +458,7 @@ function showQuestion() {
     });
 }
 
-/* Check the selected answer */
+* Check the selected answer *
 
 function checkAnswer(selectedIndex) {
 
@@ -495,7 +495,7 @@ function checkAnswer(selectedIndex) {
     } else {
 
         document.getElementById("quiz-feedback").textContent =
-            "Oops! My love for you is still 10/10 ♡";
+            "Oops! My love for you is still 1010 ♡";
     }
 
     document.getElementById("quiz-hearts").textContent =
@@ -512,7 +512,7 @@ function checkAnswer(selectedIndex) {
     }
 }
 
-/* Go to the next question */
+* Go to the next question *
 
 function nextQuestion() {
 
@@ -529,7 +529,7 @@ function nextQuestion() {
     }
 }
 
-/* Show the final result */
+* Show the final result *
 
 function showQuizResult() {
 
@@ -542,23 +542,23 @@ function showQuizResult() {
     document.querySelector(".quiz-container").innerHTML = `
         <div class="quiz-result">
 
-            <div class="quiz-result-heart">♥</div>
+            <div class="quiz-result-heart">♥<div>
 
-            <h4>OUR LITTLE LOVE QUIZ</h4>
+            <h4>OUR LITTLE LOVE QUIZ<h4>
 
-            <h2>${quizScore} / ${quizQuestions.length} Hearts ♡</h2>
+            <h2>${quizScore}  ${quizQuestions.length} Hearts ♡<h2>
 
-            <p>${resultMessage}</p>
+            <p>${resultMessage}<p>
 
             <p>
                 From December 6, 2024,
                 to every tomorrow waiting for us...
                 I'd still choose you, Mori.
-            </p>
+            <p>
 
             <button onclick="startQuiz()">
                 Play Again ♡
-            </button>
+            <button>
 
             <button
                 class="result-back-button"
@@ -566,15 +566,15 @@ function showQuizResult() {
                 style="margin-top: 12px;"
             >
                 Back to Our World ♡
-            </button>
+            <button>
 
-        </div>
+        <div>
     `;
 }
 
 
 
-/* OUR LOVE COUNTER ♡ */
+* OUR LOVE COUNTER ♡ *
 
 function updateLoveCounter() {
     const startDate = new Date(2024, 11, 6);
@@ -584,7 +584,7 @@ function updateLoveCounter() {
 
     const difference = today.getTime() - startDate.getTime();
     const daysTogether = Math.floor(
-        difference / (1000 * 60 * 60 * 24)
+        difference  (1000 * 60 * 60 * 24)
     );
 
     const counter = document.getElementById("love-days");
@@ -598,48 +598,48 @@ updateLoveCounter();
 console.log("Love counter is working!");
 
 
-// ==========================
-// OUR TIMELINE
-// ==========================
+ ==========================
+ OUR TIMELINE
+ ==========================
 
 const timelineMemories = [
     {
-        image: "images/صور/photo1.jpg",
+        image: "photo1.jpg",
         title: "Where Our Story Began",
         message: `دي كانت أول مرة أحس إن الحب حاجة حلوة أوي بكل تفاصيله. كنت مبسوطة أوي اليوم ده، ومكنتش بفكر في حاجة غير إني يا ترى عملت إيه حلو أوي كده عشان ربنا يعوضني بيك؟
 
 كان أول عيد ميلاد ليا وإحنا سوا، وحقيقي هيفضل أكتر عيد ميلاد كنت فيه مرتاحة ومبسوطة، لمجرد إنك كنت موجود فيه. 🤍`
     },
     {
-        image: "images/صور/photo2.jpg",
+        image: "photo2.jpg",
         title: "",
         message: `هنا كنت مبسوطة أوي إنك فضلت فاكر المكان ده، وفاكر إني كنت عايزة أروحه معاك، وفعلاً ودّيتني يومها.
 
 الرسمة دي ليها معاني كتير أوي بالنسبالي، وعقبال ما تبقى صورة خطوبتنا وفرحنا يا حبيبي. 🤍`
     },
     {
-        image: "images/صور/photo3.jpg",
+        image: "photo3.jpg",
         title: "",
         message: `دي أكتر صورة لما بشوفها بحس إني مطمّنة. سندتي على كتفك هتفضل دايمًا إحساس الأمان بالنسبالي.
 
 ربنا يخليك ليا يا صاحبي وحبيبي وشريك عمري. 🤍`
     },
     {
-        image: "images/صور/photo4.jpg",
+        image: "photo4.jpg",
         title: "",
         message: `كنت فخورة بيك أوي إني عيشت يوم زي ده معاك، وإن خلاص النونو بتاعي اتخرج! 🥹
 
 دايمًا هتفضل كبير في نظري، وهفضل جنبك وفخورة بيك في كل خطوة هتاخدها في حياتك. 🤍`
     },
     {
-        image: "images/صور/photo5.jpg",
+        image: "photo5.jpg",
         title: "",
         message: `ده كان أول إفطار لينا سوا في كليتك. بحب كل حاجة وأي حاجة بعملها معاك، مهما كانت بسيطة.
 
 ومش هنسى إنك دايمًا بتيجي على نفسك في حاجات كتير، لمجرد إنك عارف إنها هتبسطني. وده عندي بالدنيا كلها. 🤍`
     },
     {
-        image: "images/صور/photo6.jpg",
+        image: "photo6.jpg",
         title: "",
         message: `المكان المفضل بالنسبالي، عشان بروحه معاك. بحب أوي كل مرة بننزل نشرب منه قهوة، ونتمشى ونتكلم في أي حاجة وكل حاجة.
 
@@ -648,14 +648,14 @@ const timelineMemories = [
 يا رب دايمًا نفضل كده، ونفضل نحدد يوم ننزل فيه نتمشى ونعمل أي حاجة تبسطنا، المهم إننا سوا. 🤍`
     },
     {
-        image: "images/صور/photo7.jpg",
+        image: "photo7.jpg",
         title: "",
         message: `بعشق اليوم ده بكل تفاصيله. شكرًا إنك كنت، ولسه، وهتفضل مصدر الأمان بالنسبالي، وإنك دايمًا بتحاول عشاني.
 
 وجودك في حياتي من أحلى الحاجات اللي ربنا رزقني بيها. 🤍`
     },
     {
-        image: "images/صور/photo8.jpg",
+        image: "photo8.jpg",
         title: "",
         message: `طبعًا مقدرش أنسى إننا كنا رايحين المول عشان نجيب مناديل برستيج 😂
 
@@ -664,14 +664,14 @@ const timelineMemories = [
 ومش هنسى، وقلتلك قبل كده، إني كل مرة بنروح فيها كنت بجد بحس إننا اتجوزنا ورايحين نجيب حاجات البيت. فعقبال ما تبقى حقيقة يا رب يا حبيبي. 🤍`
     },
     {
-        image: "images/صور/photo9.jpg",
+        image: "photo9.jpg",
         title: "",
         message: `آه، كان فيه حاجات مش أحسن حاجة اليوم ده، بس في الآخر انبسطنا وقضينا يوم حلو سوا، وده عندي أهم من أي حاجة.
 
 وخد بالك بقى، دي من صوري المفضلة لينا! 🤍`
     },
     {
-        image: "images/صور/photo10.jpg",
+        image: "photo10.jpg",
         title: "And Our Story Goes On, Forever",
         message: `هتفضل دايمًا الأول، والأمان، والحب، وكل حاجة حلوة في حياتي.
 
@@ -683,9 +683,9 @@ const timelineMemories = [
     }
 ];
 
-// ==========================
-// DISPLAY OUR TIMELINE
-// ==========================
+ ==========================
+ DISPLAY OUR TIMELINE
+ ==========================
 
 function renderTimeline() {
     const track = document.getElementById("timeline-track");
@@ -734,7 +734,7 @@ function renderTimeline() {
 
         card.appendChild(flipCard);
 
-        // Only the first and last photos have titles
+         Only the first and last photos have titles
         if (memory.title) {
             const title = document.createElement("p");
             title.className = "timeline-photo-title";
@@ -749,11 +749,11 @@ function renderTimeline() {
 renderTimeline();
 
 
-/* ==========================================
+* ==========================================
    OUR LITTLE MEMORY BOX
-========================================== */
+========================================== *
 
-// All memory files live inside the memories folder.
+ All memory files live inside the memories folder.
 const memoryPhotos = [
     "photo_2026-10-20_17-23-35.jpg",
     "photo_2026-10-20_17-23-47.jpg",
@@ -862,18 +862,18 @@ const memoryCaptions = [
 let memoryItems = [];
 let memoryBoxOpened = false;
 
-// Build a mixed list of photos and videos.
+ Build a mixed list of photos and videos.
 
 function prepareMemories() {
     memoryItems = [
         ...memoryPhotos.map((file, index) => ({
             type: "photo",
-            src: "memories/photos/" + file,
+            src: "memoriesphotos" + file,
             caption: memoryCaptions[index]
         })),
         ...memoryVideos.map((file, index) => ({
             type: "video",
-            src: "memories/videos/" + file,
+            src: "memoriesvideos" + file,
             caption: memoryCaptions[memoryPhotos.length + index]
         }))
     ];
@@ -886,7 +886,7 @@ function prepareMemories() {
 }
 
 
-// Open the box and reveal the gallery.
+ Open the box and reveal the gallery.
 function openMemoryBox() {
     const boxButton = document.getElementById("memory-box-button");
     const content = document.getElementById("memory-box-content");
@@ -912,7 +912,7 @@ function openMemoryBox() {
     }, 250);
 }
 
-// Display the mixed photo and video gallery.
+ Display the mixed photo and video gallery.
 function renderMemoryGallery() {
     const gallery = document.getElementById("memory-gallery");
     if (!gallery) return;
@@ -974,7 +974,7 @@ function renderMemoryGallery() {
     });
 }
 
-// Open a selected memory in the large viewer.
+ Open a selected memory in the large viewer.
 function openMemory(index) {
     const memory = memoryItems[index];
     if (!memory) return;
@@ -985,7 +985,7 @@ function openMemory(index) {
 
     if (!viewer || !mediaContainer || !caption) return;
 
-    // Stop and clear any previously opened video.
+     Stop and clear any previously opened video.
     mediaContainer.querySelectorAll("video").forEach((video) => {
         video.pause();
         video.removeAttribute("src");
@@ -1014,7 +1014,7 @@ function openMemory(index) {
     document.body.style.overflow = "hidden";
 }
 
-// Choose a random photo or video.
+ Choose a random photo or video.
 function surpriseMemory() {
     if (!memoryBoxOpened) {
         openMemoryBox();
@@ -1026,7 +1026,7 @@ function surpriseMemory() {
     openMemory(randomIndex);
 }
 
-// Close the large viewer.
+ Close the large viewer.
 function closeMemory() {
     const viewer = document.getElementById("memory-viewer");
     const mediaContainer = document.getElementById("memory-viewer-media");
@@ -1044,7 +1044,7 @@ function closeMemory() {
     document.body.style.overflow = "";
 }
 
-// Close the viewer when clicking the dark background.
+ Close the viewer when clicking the dark background.
 document.addEventListener("click", function (event) {
     const viewer = document.getElementById("memory-viewer");
 
@@ -1053,7 +1053,7 @@ document.addEventListener("click", function (event) {
     }
 });
 
-// Close the viewer with the Escape key.
+ Close the viewer with the Escape key.
 document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
         closeMemory();
@@ -1120,9 +1120,9 @@ function backToStory() {
     document.body.style.overflow = "";
     window.scrollTo(0, 0);
 }
-/* ========================================
+* ========================================
    LOVE LETTERS — OUR LITTLE WORLD
-   ======================================== */
+   ======================================== *
 
 const loveLetters = [
     {
@@ -1255,14 +1255,14 @@ function renderLetters() {
 
         button.innerHTML = `
             <div class="envelope-scene">
-                <div class="envelope-body"></div>
-                <div class="envelope-paper">A little piece of my heart ♡</div>
-                <div class="envelope-flap"></div>
-                <div class="envelope-front"></div>
-                <div class="envelope-seal">♡</div>
-            </div>
-            <span class="letter-title"></span>
-            <span class="letter-hint">Open my letter ♡</span>
+                <div class="envelope-body"><div>
+                <div class="envelope-paper">A little piece of my heart ♡<div>
+                <div class="envelope-flap"><div>
+                <div class="envelope-front"><div>
+                <div class="envelope-seal">♡<div>
+            <div>
+            <span class="letter-title"><span>
+            <span class="letter-hint">Open my letter ♡<span>
         `;
 
         button.querySelector(".letter-title").textContent =
@@ -1297,7 +1297,7 @@ function showLoveLetter(index, envelope) {
         modal.className = "love-letter-modal";
 
         modal.innerHTML = `
-            <div class="love-letter-overlay"></div>
+            <div class="love-letter-overlay"><div>
 
             <article
                 class="love-letter-paper"
@@ -1310,20 +1310,20 @@ function showLoveLetter(index, envelope) {
                     type="button"
                     class="love-letter-close"
                     aria-label="إغلاق الجواب"
-                >×</button>
+                >×<button>
 
                 <p class="love-letter-small-label" dir="ltr">
                     A LITTLE PIECE OF MY HEART ♡
-                </p>
+                <p>
 
-                <h2 id="love-letter-modal-title" dir="ltr"></h2>
+                <h2 id="love-letter-modal-title" dir="ltr"><h2>
 
-                <div class="love-letter-message"></div>
+                <div class="love-letter-message"><div>
 
                 <p class="love-letter-signature">
                     With all my love ♡
-                </p>
-            </article>
+                <p>
+            <article>
         `;
 
         document.body.appendChild(modal);

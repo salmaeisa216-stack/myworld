@@ -868,12 +868,12 @@ function prepareMemories() {
     memoryItems = [
         ...memoryPhotos.map((file, index) => ({
             type: "photo",
-            src: "memoriesphotos" + file,
+            src: file,
             caption: memoryCaptions[index]
         })),
         ...memoryVideos.map((file, index) => ({
             type: "video",
-            src: "memoriesvideos" + file,
+            src: file,
             caption: memoryCaptions[memoryPhotos.length + index]
         }))
     ];
